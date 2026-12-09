@@ -1,20 +1,20 @@
 {
-  "name": "chuk_term",
-  "package": "chuk-term",
-  "version": "1.0.0",
-  "title": "مكتبة chuk_term — مكتبة chuk_term للغة APL للغة APL",
-  "description": "مكتبة chuk_term للغة APL. كلمات عربية للغة APL تلف حزمة chuk_term.",
-  "entry": "chuk_term_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chuk-term"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chuk_term"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chuk_term"
+ "name": "chuk_term",
+ "package": "chuk-term",
+ "version": "1.0.0",
+ "title": "مكتبة chuk_term للغة APL",
+ "description": "مكتبة chuk_term للغة APL. كلمات عربية للغة APL تلف حزمة chuk_term.",
+ "entry": "chuk_term_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chuk-term"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chuk_term"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chuk_term"
 }
