@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chuk_term للغة APL
 
 مكتبة chuk_term للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chuk_term`.
